@@ -42,7 +42,7 @@ During this program, we will concentrate on some of the web development sections
 | 5 | Final project|
 
 ## Conclusion
-Thank you for reading this far. I hope I see you join in the project
+Thank you for reading this far. I hope you enjoy your time here
 
 
 
