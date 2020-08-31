@@ -1,4 +1,5 @@
 # Welcome!!
+![Welcome](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.iemoji.com%2Fview%2Femoji%2F2%2Fsmileys-people%2Fsmiling-face-with-smiling-eyes&psig=AOvVaw3yHsDOXvSaviqjZcNEE5Br&ust=1598998611468000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNjC6pO8xusCFQAAAAAdAAAAABAI)
 Welcome to this course where I will be sharing the basics of front-end web development with you.
 
 ## Introduction
@@ -11,24 +12,20 @@ The goals of this project are simple:
 1. Enable you to contribute to a larger project through the opensource Odin Project web development course that we will be using
 
 ## Expectations
-I recently found a great open-source tool called The Odin project that has an easy explanation of web development concepts.
-This will be our primary resource for our sessions.
-
-
 - For the introduction, we will concentrate on front-end web development using HTML, CSS, and JavaScript.
-- I hope that these sessions will spark off interest in learning more in web development and beyond. 
+- I hope that these sessions will spark off interest in learning more in web development and other software engineering fields. 
 
-*Note: I will also be learning along with everyone, so we will all be resources to each other!*
+*Note: I will also be learning along with everyone, so we will all be resources to each other.*
 
 Together, we will enjoy the ride, steady, and coding!
 
 ## Resources
 I understand that not everyone is able to access the internet all the time and that is my motivation to have less of the synchronous meetings.
-Our primary resource for this class is the [Odin Project](https://www.theodinproject.com/home). Although it is not required, I highly recommend setting up an account with The Odin project to keep track of your progress.
-In addition to weekly zoom meetings, I will be available for extra support by email, Slack, or another communication channel.
+All the required resources will be in the pages on the right-side navigation.
+In addition to weekly zoom meetings, I will be available for extra support by email, Facebook group, or another communication channel.
 
 ## Plan
-During this program, we will concentrate on some of the web development sections on [Odin Project](https://www.theodinproject.com/home), although it is recommended to look through the other sections too
+During this program, we will do a couple of mini-projects in the three weeks of study and a big project in the last week of the program. 
 
 
 
