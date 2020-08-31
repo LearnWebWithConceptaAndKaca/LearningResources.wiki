@@ -1,5 +1,5 @@
 # Welcome!!
-![Welcome](https://www.google.com/url?sa=i&url=https%3A%2F%2Fpixabay.com%2Fillustrations%2Femoticon-smile-emoji-happy-2120024%2F&psig=AOvVaw28PrWZASycVFNo24a2zdRo&ust=1598998658207000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKi7gKu8xusCFQAAAAAdAAAAABAD)
+![Welcome](https://github.com/LearnWebWithConcepta/LearningResources/blob/master/smile/smile.png)
 Welcome to this course where I will be sharing the basics of front-end web development with you.
 
 ## Introduction
