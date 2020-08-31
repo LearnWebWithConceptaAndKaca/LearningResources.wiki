@@ -1,5 +1,7 @@
 # Welcome!!
 ![Welcome](https://github.com/LearnWebWithConcepta/LearningResources/blob/master/smile/smile.png)
+
+
 Welcome to this course where I will be sharing the basics of front-end web development with you.
 
 ## Introduction
