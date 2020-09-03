@@ -11,7 +11,7 @@ Welcome aboard, everyone!
 ## Goals
 The goals of this project are simple:
 1. steadily introduce you to what coding is through an introduction to web development
-1. Enable you to contribute to a larger project through the opensource Odin Project web development course that we will be using
+1. To explore programming on mobile phones using the Spck editor  
 
 ## Expectations
 - For the introduction, we will concentrate on front-end web development using HTML, CSS, and JavaScript.
@@ -22,9 +22,10 @@ The goals of this project are simple:
 Together, we will enjoy the ride, steady, and coding!
 
 ## Resources
-I understand that not everyone is able to access the internet all the time and that is my motivation to have less of the synchronous meetings.
-All the required resources will be in the pages on the right-side navigation.
+- I understand that not everyone is able to access the internet all the time and that is my motivation to have less of the synchronous meetings.
+- All the required resources will be in the pages on the right-side navigation.
 In addition to weekly zoom meetings, I will be available for extra support by email, Facebook group, or another communication channel.
+- Since everyone is not able to access a laptop, we thought it wise to have all our coding supported on phones.
 
 ## Plan
 During this program, we will do a couple of mini-projects in the three weeks of study and a big project in the last week of the program. 
@@ -34,8 +35,8 @@ During this program, we will do a couple of mini-projects in the three weeks of 
 |Week|To Cover|
 |--------|--------|
 | 0 | Installations |
-| 1 | Git basics |
-| 2 | HTML |
+| 1 |HTML |
+| 2 | Git basics |
 | 3 | CSS |
 | 4 | JS Basics |
 | 5 | Final project|
