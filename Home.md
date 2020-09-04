@@ -2,10 +2,13 @@
 ![Welcome](https://github.com/LearnWebWithConcepta/LearningResources/blob/master/images/smile.png)
 
 
-Welcome to this course where I will be sharing the basics of front-end web development with you.
+Welcome to this course where you will explore the basics of front-end web development with you.
 
 ## Introduction
 This is my personal initiative to share my coding skills with my old girls from Maryhill High School. My motivation stems off from a conversation I heard with one friend about how schools in Uganda have been closed due to COVID-19 lockdown for over five months. I thought this would be a great time to share some of my coding skills with my peers back home.
+
+I could not pull this off alone, so I invited my brilliant sister Clare Kahuma Allelua(Kaca) to join me and we work on this project together.
+
 Welcome aboard, everyone!
 
 ## Goals
@@ -17,7 +20,7 @@ The goals of this project are simple:
 - For the introduction, we will concentrate on front-end web development using HTML, CSS, and JavaScript.
 - I hope that these sessions will spark off interest in learning more in web development and other software engineering fields. 
 
-*Note: I will also be learning along with everyone, so we will all be resources to each other.*
+*Note: Kaca and I will also be learning along with everyone, so we will all be resources to each other.*
 
 Together, we will enjoy the ride, steady, and coding!
 
